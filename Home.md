@@ -1,6 +1,6 @@
-The only useful page in this wiki will probably be the [Hours Database](https://github.com/ialexryan/whatsopen.caltech.edu/wiki/Hours-Database) page.
+The only useful page in this wiki is the [Hours Database](https://github.com/ialexryan/whatsopen.caltech.edu/wiki/Hours-Database) page.
 
-The [raw source](https://raw.githubusercontent.com/wiki/ialexryan/whatsopen.caltech.edu/Hours-Database.md) of that page will be accessed by the client and parsed as JSON.
+The [raw source](https://rawgit.com/wiki/ialexryan/whatsopen.caltech.edu/Hours-Database.md) of that page will be accessed by the client and parsed as JSON.
 
 Opening times are represented as an array of pairs of opening and closing times, represented as integers in 24hr clock format. Note that closing times above 2400 (up to 2900) are acceptable to describe places that are open across the midnight date boundary.
 
@@ -20,3 +20,5 @@ The structure of the JSON data is as follows:
   }
 }
 ```
+
+To contribute fixes or additions to opening times, edit the [Hours Database](https://github.com/ialexryan/whatsopen.caltech.edu/wiki/Hours-Database) page. Remember that JSON forbids trailing commas!
