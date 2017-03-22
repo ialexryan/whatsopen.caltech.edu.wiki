@@ -10,12 +10,12 @@ The structure of the JSON data is as follows:
 {"categoryName":
   {"placeName":
     {"Sunday": [],
-      "Monday":[[700, 1000], [1300, 1500]],
-      "Tuesday":[[1700, 1930]],
-      "Wednesday":[[900, 2400]],
-      "Thursday":[[2200, 2530]],
-      "Friday":[[0, 2700]],
-      "Saturday":[]
+      "Monday": [[700, 1000], [1300, 1500]],
+      "Tuesday": [[1700, 1930]],
+      "Wednesday": [[900, 2400]],
+      "Thursday": [[2200, 2530]],
+      "Friday": [[0, 2700]],
+      "Saturday": []
     }
   }
 }
