@@ -1,12 +1,12 @@
 { "foodPlaces":
   { "Open Kitchen":
-    { "Sunday":    [[1000, 1500]],
+    { "Sunday":    [[900, 1500]],
       "Monday":    [[730, 1130], [1500, 1900]],
       "Tuesday":   [[730, 1130], [1500, 1900]],
       "Wednesday": [[730, 1130], [1500, 1900]],
       "Thursday":  [[730, 1130], [1500, 1900]],
       "Friday":    [[730, 1130], [1500, 1900]],
-      "Saturday":  [[1000, 1500]]
+      "Saturday":  [[900, 1500]]
     },
     "Chandler (Breakfast)":
     { "Sunday":    [],
