@@ -4,7 +4,7 @@ The [raw source](https://rawgit.com/wiki/ialexryan/whatsopen.caltech.edu/Hours-D
 
 Opening times are represented as an array of pairs of opening and closing times, represented as integers in 24hr clock format. Note that closing times above 2400 (up to 2900) are acceptable to describe places that are open across the midnight date boundary.
 
-The structure of the JSON data is as follows:
+Here's the structure of the JSON data, with some example times:
 
 ```JSON
 {"categoryName":
