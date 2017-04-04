@@ -54,13 +54,13 @@
       "Saturday":  []
     },
     "Red Door":
-    { "Sunday":    [],
-      "Monday":    [[730, 1730]],
-      "Tuesday":   [[730, 1730]],
-      "Wednesday": [[730, 1730]],
-      "Thursday":  [[730, 1730]],
-      "Friday":    [[730, 1730]],
-      "Saturday":  []
+    { "Sunday":    [[1100, 2000]],
+      "Monday":    [[730, 2500]],
+      "Tuesday":   [[730, 2500]],
+      "Wednesday": [[730, 2500]],
+      "Thursday":  [[730, 2500]],
+      "Friday":    [[730, 2500]],
+      "Saturday":  [[1200, 2500]]
     },
     "Broad Cafe":
     { "Sunday":    [],
@@ -99,13 +99,13 @@
       "Saturday":  []
     },
     "C-Store":
-    { "Sunday":    [[1200, 2500]],
-      "Monday":    [[1030, 2500]],
-      "Tuesday":   [[1030, 2500]],
-      "Wednesday": [[1030, 2500]],
-      "Thursday":  [[1030, 2500]],
-      "Friday":    [[1030, 2500]],
-      "Saturday":  [[1100, 2000]]
+    { "Sunday":    [],
+      "Monday":    [],
+      "Tuesday":   [],
+      "Wednesday": [],
+      "Thursday":  [],
+      "Friday":    [],
+      "Saturday":  []
     }
   },
   "libraryPlaces":
