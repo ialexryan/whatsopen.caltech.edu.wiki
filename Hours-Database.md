@@ -97,15 +97,6 @@
       "Thursday":  [[2200, 2600]],
       "Friday":    [],
       "Saturday":  []
-    },
-    "C-Store":
-    { "Sunday":    [],
-      "Monday":    [],
-      "Tuesday":   [],
-      "Wednesday": [],
-      "Thursday":  [],
-      "Friday":    [],
-      "Saturday":  []
     }
   },
   "libraryPlaces":
