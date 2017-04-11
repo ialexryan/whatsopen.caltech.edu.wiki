@@ -53,14 +53,14 @@
       "Friday":    [[1130, 1300]],
       "Saturday":  []
     },
-    "Red Door":
-    { "Sunday":    [[1100, 2000]],
+    "Red Door Marketplace":
+    { "Sunday":    [[1200, 2500]],
       "Monday":    [[730, 2500]],
       "Tuesday":   [[730, 2500]],
       "Wednesday": [[730, 2500]],
       "Thursday":  [[730, 2500]],
       "Friday":    [[730, 2500]],
-      "Saturday":  [[1200, 2500]]
+      "Saturday":  [[1200, 1800]]
     },
     "Broad Cafe":
     { "Sunday":    [],
