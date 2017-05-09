@@ -1,5 +1,7 @@
 { "foodPlaces":
-  { "Open Kitchen":
+  {
+
+    "Open Kitchen":
     { "Sunday":    [[900, 1500]],
       "Monday":    [[730, 1130], [1500, 1900]],
       "Tuesday":   [[730, 1130], [1500, 1900]],
@@ -100,7 +102,9 @@
     }
   },
   "libraryPlaces":
-  { "SFL":
+  {
+
+    "SFL":
     { "Sunday":    [[900, 2400]],
       "Monday":    [[0, 2400]],
       "Tuesday":   [[0, 2400]],
@@ -156,7 +160,9 @@
     }
   },
   "miscPlaces":
-  { "Package Annex":
+  {
+
+    "Package Annex":
     { "Sunday":    [],
       "Monday":    [[1200, 1600], [2000, 2200]],
       "Tuesday":   [[1200, 1600], [2000, 2200]],
