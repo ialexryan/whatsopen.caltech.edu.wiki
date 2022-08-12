@@ -10,7 +10,7 @@
       "Friday":    [[730, 1130], [1500, 1900]],
       "Saturday":  [[900, 1500]]
     },
-    "Chandler (Breakfast)":
+    "Browne (Breakfast)":
     { "Sunday":    [],
       "Monday":    [[700, 1000]],
       "Tuesday":   [[700, 1000]],
@@ -19,7 +19,7 @@
       "Friday":    [[700, 1000]],
       "Saturday":  []
     },
-    "Chandler (Sushi)":
+    "Browne (Sushi)":
     { "Sunday":    [],
       "Monday":    [[1100, 1330]],
       "Tuesday":   [[1100, 1330]],
@@ -28,7 +28,7 @@
       "Friday":    [[1100, 1330]],
       "Saturday":  []
     },
-    "Chandler (Lunch)":
+    "Browne (Lunch)":
     { "Sunday":    [],
       "Monday":    [[1100, 1430]],
       "Tuesday":   [[1100, 1430]],
@@ -37,7 +37,7 @@
       "Friday":    [[1100, 1430]],
       "Saturday":  []
     },
-    "Chandler (Pizza/Grill)":
+    "Browne (Pizza/Grill)":
     { "Sunday":    [],
       "Monday":    [[1100, 1530]],
       "Tuesday":   [[1100, 1530]],
