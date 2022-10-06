@@ -2,21 +2,21 @@
   {
 
     "Open Kitchen":
-    { "Sunday":    [[900, 1500]],
-      "Monday":    [[730, 1130], [1500, 1900]],
-      "Tuesday":   [[730, 1130], [1500, 1900]],
-      "Wednesday": [[730, 1130], [1500, 1900]],
-      "Thursday":  [[730, 1130], [1500, 1900]],
-      "Friday":    [[730, 1130], [1500, 1900]],
-      "Saturday":  [[900, 1500]]
+    { "Sunday":    [],
+      "Monday":    [[700, 1100], [1500, 1900]],
+      "Tuesday":   [[700, 1100], [1500, 1900]],
+      "Wednesday": [[700, 1100], [1500, 1900]],
+      "Thursday":  [[700, 1100], [1500, 1900]],
+      "Friday":    [[700, 1100], [1500, 1900]],
+      "Saturday":  []
     },
     "Browne (Breakfast)":
     { "Sunday":    [],
-      "Monday":    [[700, 1000]],
-      "Tuesday":   [[700, 1000]],
-      "Wednesday": [[700, 1000]],
-      "Thursday":  [[700, 1000]],
-      "Friday":    [[700, 1000]],
+      "Monday":    [[700, 1030]],
+      "Tuesday":   [[700, 1030]],
+      "Wednesday": [[700, 1030]],
+      "Thursday":  [[700, 1030]],
+      "Friday":    [[700, 1030]],
       "Saturday":  []
     },
     "Browne (Sushi)":
@@ -28,13 +28,22 @@
       "Friday":    [[1100, 1330]],
       "Saturday":  []
     },
+    "Browne (Brunch - Grill & Comfort Station)":
+    { "Sunday":    [[900, 1500]],
+      "Monday":    [],
+      "Tuesday":   [],
+      "Wednesday": [],
+      "Thursday":  [],
+      "Friday":    [],
+      "Saturday":  [[900, 1500]]
+    },
     "Browne (Lunch)":
     { "Sunday":    [],
-      "Monday":    [[1100, 1430]],
-      "Tuesday":   [[1100, 1430]],
-      "Wednesday": [[1100, 1430]],
-      "Thursday":  [[1100, 1430]],
-      "Friday":    [[1100, 1430]],
+      "Monday":    [[1100, 1530]],
+      "Tuesday":   [[1100, 1530]],
+      "Wednesday": [[1100, 1530]],
+      "Thursday":  [[1100, 1530]],
+      "Friday":    [[1100, 1530]],
       "Saturday":  []
     },
     "Browne (Pizza/Grill)":
@@ -46,7 +55,16 @@
       "Friday":    [[1100, 1530]],
       "Saturday":  []
     },
-    "South House Kitchens":
+    "Browne (Dinner)":
+    { "Sunday":    [],
+      "Monday":    [[1700, 1930]],
+      "Tuesday":   [[1700, 1930]],
+      "Wednesday": [[1700, 1930]],
+      "Thursday":  [[1700, 1930]],
+      "Friday":    [[1700, 1930]],
+      "Saturday":  []
+    },
+    "South House Kitchen":
     { "Sunday":    [],
       "Monday":    [[1130, 1300]],
       "Tuesday":   [[1130, 1300]],
@@ -56,21 +74,39 @@
       "Saturday":  []
     },
     "Red Door Marketplace":
-    { "Sunday":    [[1200, 2500]],
-      "Monday":    [[730, 2500]],
-      "Tuesday":   [[730, 2500]],
-      "Wednesday": [[730, 2500]],
-      "Thursday":  [[730, 2500]],
-      "Friday":    [[730, 2500]],
-      "Saturday":  [[1200, 1800]]
+    { "Sunday":    [[1500, 2600]],
+      "Monday":    [[700, 2600]],
+      "Tuesday":   [[700, 2600]],
+      "Wednesday": [[700, 2600]],
+      "Thursday":  [[700, 2600]],
+      "Friday":    [[700, 2600]],
+      "Saturday":  [[1500, 2600]]
     },
-    "Broad Cafe":
+    "Avery Kitchen":
     { "Sunday":    [],
-      "Monday":    [[745, 1430]],
-      "Tuesday":   [[745, 1430]],
-      "Wednesday": [[745, 1430]],
-      "Thursday":  [[745, 1430]],
-      "Friday":    [[745, 1430]],
+      "Monday":    [[1130, 1300]],
+      "Tuesday":   [[1130, 1300]],
+      "Wednesday": [[1130, 1300]],
+      "Thursday":  [[1130, 1300]],
+      "Friday":    [[1130, 1300]],
+      "Saturday":  []
+    },
+    "Broad Cafe (Breakfast)":
+    { "Sunday":    [],
+      "Monday":    [[730, 1030]],
+      "Tuesday":   [[730, 1030]],
+      "Wednesday": [[730, 1030]],
+      "Thursday":  [[730, 1030]],
+      "Friday":    [[730, 1030]],
+      "Saturday":  []
+    },
+    "Broad Cafe (Lunch)":
+    { "Sunday":    [],
+      "Monday":    [[1100, 1430]],
+      "Tuesday":   [[1100, 1430]],
+      "Wednesday": [[1100, 1430]],
+      "Thursday":  [[1100, 1430]],
+      "Friday":    [[1100, 1430]],
       "Saturday":  []
     },
     "House Dinner":
@@ -81,46 +117,28 @@
       "Thursday":  [[1730, 1900]],
       "Friday":    [[1730, 1900]],
       "Saturday":  []
-    },
-    "Chouse (Grill)":
-    { "Sunday":    [[2200, 2530]],
-      "Monday":    [[2200, 2530]],
-      "Tuesday":   [[2200, 2530]],
-      "Wednesday": [[2200, 2530]],
-      "Thursday":  [[2200, 2530]],
-      "Friday":    [],
-      "Saturday":  []
-    },
-    "Chouse":
-    { "Sunday":    [[2200, 2600]],
-      "Monday":    [[2200, 2600]],
-      "Tuesday":   [[2200, 2600]],
-      "Wednesday": [[2200, 2600]],
-      "Thursday":  [[2200, 2600]],
-      "Friday":    [],
-      "Saturday":  []
     }
   },
   "libraryPlaces":
   {
 
-    "SFL":
-    { "Sunday":    [[900, 2400]],
-      "Monday":    [[0, 2400]],
+    "SFL (ID required)":
+    { "Sunday":    [[1300, 2100]],
+      "Monday":    [[800, 2400]],
       "Tuesday":   [[0, 2400]],
       "Wednesday": [[0, 2400]],
       "Thursday":  [[0, 2400]],
-      "Friday":    [[0, 2700]],
-      "Saturday":  [[900, 2600]]
+      "Friday":    [[0, 2200]],
+      "Saturday":  [[1200, 2000]]
     },
-    "Millikan Library":
-    { "Sunday":    [[900, 2400]],
-      "Monday":    [[800, 2400]],
-      "Tuesday":   [[800, 2400]],
-      "Wednesday": [[800, 2400]],
-      "Thursday":  [[800, 2400]],
-      "Friday":    [[800, 2400]],
-      "Saturday":  [[900, 2400]]
+    "Caltech Hall Library (ID required)":
+    { "Sunday":    [],
+      "Monday":    [[800, 1800]],
+      "Tuesday":   [[800, 1800]],
+      "Wednesday": [[800, 2300]],
+      "Thursday":  [[800, 2300]],
+      "Friday":    [[800, 1800]],
+      "Saturday":  []
     },
     "Dabney Library":
     { "Sunday":    [],
@@ -149,44 +167,62 @@
       "Friday":    [[800, 1700]],
       "Saturday":  []
     },
-    "Archives":
+    "Archives - by appointment only":
     { "Sunday":    [],
-      "Monday":    [[800, 1700]],
-      "Tuesday":   [[800, 1700]],
-      "Wednesday": [[800, 1700]],
-      "Thursday":  [[800, 1700]],
-      "Friday":    [[800, 1700]],
+      "Monday":    [],
+      "Tuesday":   [],
+      "Wednesday": [],
+      "Thursday":  [],
+      "Friday":    [],
       "Saturday":  []
     }
   },
   "miscPlaces":
   {
 
-    "Package Annex":
+    "The Tech Express":
     { "Sunday":    [],
-      "Monday":    [[1200, 1600], [2000, 2200]],
-      "Tuesday":   [[1200, 1600], [2000, 2200]],
-      "Wednesday": [[1200, 1600], [2000, 2200]],
-      "Thursday":  [[1200, 1600], [2000, 2200]],
-      "Friday":    [[1200, 1600], [2000, 2200]],
+      "Monday":    [[830, 1630]],
+      "Tuesday":   [[830, 1630]],
+      "Wednesday": [[830, 1630]],
+      "Thursday":  [[830, 1630]],
+      "Friday":    [[830, 1630]],
       "Saturday":  []
     },
-    "Gym":
-    { "Sunday":    [[800, 2000]],
-      "Monday":    [[600, 2230]],
-      "Tuesday":   [[600, 2230]],
-      "Wednesday": [[600, 2230]],
-      "Thursday":  [[600, 2230]],
-      "Friday":    [[600, 2230]],
-      "Saturday":  [[800, 2000]]
+    "Braun Gym (Building)":
+    { "Sunday":    [[1000, 1800]],
+      "Monday":    [[600, 2200]],
+      "Tuesday":   [[600, 2200]],
+      "Wednesday": [[600, 2200]],
+      "Thursday":  [[600, 2200]],
+      "Friday":    [[600, 2200]],
+      "Saturday":  [[1000, 1800]]
+    },
+    "Braun Gym (Barn, Brown Gym, Field, Tennis Courts)":
+    { "Sunday":    [[1000, 1745]],
+      "Monday":    [[600, 2130]],
+      "Tuesday":   [[600, 2130]],
+      "Wednesday": [[600, 2130]],
+      "Thursday":  [[600, 2130]],
+      "Friday":    [[600, 2130]],
+      "Saturday":  [[1000, 1745]]
+    },
+    "Braun Gym (Pool Deck)":
+    { "Sunday":    [[1400, 1745]],
+      "Monday":    [[600, 900], [1100, 1400], [1600, 2030]],
+      "Tuesday":   [[600, 900], [1100, 1400], [1600, 2030]],
+      "Wednesday": [[600, 900], [1100, 1400], [1600, 2030]],
+      "Thursday":  [[600, 900], [1100, 1400], [1600, 2030]],
+      "Friday":    [[600, 900], [1100, 1400], [1600, 2030]],
+      "Saturday":  [[1400, 1745]]
     },
     "Bookstore":
     { "Sunday":    [],
-      "Monday":    [[830, 1730]],
-      "Tuesday":   [[830, 1730]],
-      "Wednesday": [[830, 1730]],
-      "Thursday":  [[830, 1730]],
-      "Friday":    [[830, 1730]],
+      "Monday":    [[900, 1730]],
+      "Tuesday":   [[900, 1730]],
+      "Wednesday": [[900, 1730]],
+      "Thursday":  [[900, 1730]],
+      "Friday":    [[900, 1730]],
       "Saturday":  []
     }
   }
