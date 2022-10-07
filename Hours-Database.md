@@ -11,13 +11,13 @@
       "Saturday":  []
     },
     "Browne (Breakfast)":
-    { "Sunday":    [],
+    { "Sunday":    [[900, 1500]],
       "Monday":    [[700, 1030]],
       "Tuesday":   [[700, 1030]],
       "Wednesday": [[700, 1030]],
       "Thursday":  [[700, 1030]],
       "Friday":    [[700, 1030]],
-      "Saturday":  []
+      "Saturday":  [[900, 1500]]
     },
     "Browne (Sushi)":
     { "Sunday":    [],
@@ -27,16 +27,7 @@
       "Thursday":  [[1100, 1330]],
       "Friday":    [[1100, 1330]],
       "Saturday":  []
-    },
-    "Browne (Brunch - Grill & Comfort Station)":
-    { "Sunday":    [[900, 1500]],
-      "Monday":    [],
-      "Tuesday":   [],
-      "Wednesday": [],
-      "Thursday":  [],
-      "Friday":    [],
-      "Saturday":  [[900, 1500]]
-    },
+    }
     "Browne (Lunch)":
     { "Sunday":    [],
       "Monday":    [[1100, 1530]],
@@ -165,15 +156,6 @@
       "Wednesday": [[800, 1700]],
       "Thursday":  [[800, 1700]],
       "Friday":    [[800, 1700]],
-      "Saturday":  []
-    },
-    "Archives - by appointment only":
-    { "Sunday":    [],
-      "Monday":    [],
-      "Tuesday":   [],
-      "Wednesday": [],
-      "Thursday":  [],
-      "Friday":    [],
       "Saturday":  []
     }
   },
