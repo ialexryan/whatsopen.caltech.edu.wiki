@@ -27,7 +27,7 @@
       "Thursday":  [[1100, 1330]],
       "Friday":    [[1100, 1330]],
       "Saturday":  []
-    }
+    },
     "Browne (Lunch)":
     { "Sunday":    [],
       "Monday":    [[1100, 1530]],
